@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "name": "Aincrad: Cardinal System",
+  "identifier": "aincrad_cardinal_system",
+  "author": "Custom Build (SAO Cardinal x TideTheme Inspired)",
+  "github": "https://github.com/miyasenapi/aincrad-cardinal-system",
+  "homepage": "https://github.com/miyasenapi/aincrad-cardinal-system",
+  "description": "Sword Art Online Cardinal System x TideTheme JS engine for Lumiverse: Web Audio crystalline UI SFX, Link Start 5-sense dive-in overlay, live interactive Glass Story Tower, 3D mouse-tilt hover, and auto-cleaning polygonal glass-shard transitions.",
+  "permissions": [
+    "ui_panels"
+  ],
+  "entry_frontend": "frontend.js",
+  "minimum_lumiverse_version": "0.1.0"
+}
