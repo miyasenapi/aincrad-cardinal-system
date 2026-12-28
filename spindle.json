@@ -1,0 +1,20 @@
+{
+  "version": "4.0.0",
+  "name": "Aincrad: Cardinal System",
+  "identifier": "aincrad_cardinal_system",
+  "author": "miyasenapi",
+  "github": "https://github.com/miyasenapi/aincrad-cardinal-system",
+  "homepage": "https://github.com/miyasenapi/aincrad-cardinal-system",
+  "description": "Authentic Sword Art Online cascading orb menus, split-band O/X modals, 5-check Link Start Dive & Arrive transitions, 3-Face 3D Cube Deck, hexagonal Glass Story Tower, backend-powered Turn Intel (token breakdown + triggered World Books), rotating mobile Arc Dial, Quick Vertical Chain, 5 atmospheric world scenes, 16-cue Web Audio synth, and Live Glass Studio.",
+  "permissions": [
+    "ui_panels",
+    "chats",
+    "characters",
+    "personas",
+    "world_books",
+    "presets"
+  ],
+  "entry_backend": "backend.js",
+  "entry_frontend": "frontend.js",
+  "minimum_lumiverse_version": "0.1.0"
+}
